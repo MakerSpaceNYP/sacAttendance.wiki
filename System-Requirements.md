@@ -1,3 +1,5 @@
 # System Requirements 
-1. ....
-2. ..... 
+1. AIRTABLE API 
+2. Dependencies 
+   -node.js
+   -

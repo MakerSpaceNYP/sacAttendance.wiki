@@ -1,1 +1,1 @@
-# How to use the SAC attendance system 
+# How to use the SAC Attendance System 

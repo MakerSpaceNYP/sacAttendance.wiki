@@ -1,8 +1,3 @@
 # System Requirements 
-1. system version 
-
-2. Dependencies
-    - node.js
-    - Airtable database
-    - git
-  
+1. Node.js v14.16.0
+2. The website is hosted on Azure

@@ -1,3 +1,5 @@
+# CREDITS & LICENSES
+
 ## Credits 
 ### Project Contributors:
 * Xinyang
@@ -6,5 +8,5 @@
 * Neha
 
 ## License
-**Author: "MakerspaceNYP"** <br>
-**License: "MIT" **
+Author: "MakerspaceNYP" <br>
+License: "MIT" 

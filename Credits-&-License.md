@@ -5,6 +5,6 @@
 * Tony
 * Neha
 
-## #License
-***Author: "MakerspaceNYP"**
-***License: "MIT" **
+## License
+**Author: "MakerspaceNYP"**
+**License: "MIT" **

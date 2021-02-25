@@ -6,5 +6,5 @@
 * Neha
 
 ## License
-**Author: "MakerspaceNYP"**
+**Author: "MakerspaceNYP"** <br>
 **License: "MIT" **

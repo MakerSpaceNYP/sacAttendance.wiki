@@ -1,9 +1,10 @@
 # Credits 
-* Xinyang
-* Dylan
-* Tony
-* Neha
+Project Contributors:
+ * Xinyang
+ * Dylan
+ * Tony
+ * Neha
 
 #License
-***Author: "MakerspaceNYP"***
-***License: "MIT" ***
+* ***Author: "MakerspaceNYP"***
+* ***License: "MIT" ***

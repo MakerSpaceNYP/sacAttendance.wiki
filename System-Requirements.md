@@ -1,5 +1,8 @@
 # System Requirements 
-1. AIRTABLE API 
-2. Dependencies 
-   -node.js
-   -
+1. system version 
+
+2. Dependencies
+    - node.js
+    - Airtable database
+    - git
+  

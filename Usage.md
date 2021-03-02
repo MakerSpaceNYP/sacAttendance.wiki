@@ -10,8 +10,8 @@
 
 
 ## Version 
-to access the version, domain name/about
-in the package.json file <br>
+to access the version --> domain name/about <br>
+In the package.json file <br>
 you have to manually update the year, month, date, hours and minutes <br>
 the current version is 1.0.0<br>
 1. A bug fix: last 0 increase by 1

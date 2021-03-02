@@ -1,5 +1,5 @@
 # How to use the SAC Attendance System 
-### GIT FLOW
+## GIT FLOW
 1. After doing a deep pull from GitHub <br>
 2. Create a feature branch from the development branch <br>
 3. Work on the feature branch and when it is completed, click finish feature <br>

@@ -7,3 +7,13 @@
 5. After that,commit the feature branch back to the development branch, then push it <br>
 6. Resolve feedback <br>
 7. Merge pull request and resolve all merge conflicts <br>
+
+
+## Version 
+to access the version, domain name/about
+in the package.json file <br>
+you have to manually update the year, month, date, hours and minutes <br>
+the current version is 1.0.0<br>
+1. A bug fix: last 0 increase by 1
+2. Small update: middle 0 increase by 1 
+3. Big update ( breaking change update ): first 0 increase by 1

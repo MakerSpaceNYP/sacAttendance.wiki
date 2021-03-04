@@ -13,19 +13,17 @@ database
 
 
 ## Callback
-````Brief Definition: A callback is a function passed as an argument to another function. This technique allows a function to call another function. ````
-````A callback function can run after another function has finished````
-````<br>````
+Brief Definition: A callback is a function passed as an argument to another function. This technique allows a function to call another function.
+A callback function can run after another function has finished
+<br>
 
-````**References for callback:**````
-````* https://www.w3schools.com/js/js_callback.asp````
-````<end>````
+**References for callback:**
+* https://www.w3schools.com/js/js_callback.asp
 
-
-````<br>````
-````**Note: **````
-````<br>````
-````AIRTABLE API uses callback ````
-````<br>````
-````in the project code, we have used callback basically nested callback (callback hell)````
+<br>
+**Note: **
+<br>
+AIRTABLE API uses callback 
+<br>
+in the project code, we have used callback basically nested callback (callback hell)
 

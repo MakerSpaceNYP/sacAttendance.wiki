@@ -17,10 +17,10 @@ Brief Definition: A callback is a function passed as an argument to another func
 A callback function can run after another function has finished
 <br>
 
-References for callback:
+**References for callback:**
 * https://www.w3schools.com/js/js_callback.asp
 <br>
-Note: 
+**Note: **
 <br>
 AIRTABLE API uses callback 
 <br>

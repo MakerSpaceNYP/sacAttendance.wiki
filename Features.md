@@ -10,3 +10,14 @@ database
 * Check in date and time
 
 ## Logging Out
+
+
+CALLBACK
+brief definition:
+
+Airtable API uses callback 
+References for callback:
+W3 schools
+
+Note: in the project code, we have used callback basically nested callback (callback hell)
+

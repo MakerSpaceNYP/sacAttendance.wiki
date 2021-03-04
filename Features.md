@@ -12,12 +12,14 @@ database
 ## Logging Out
 
 
-CALLBACK
-brief definition:
-
-Airtable API uses callback 
+## CALLBACK
+Brief Definition: A callback is a function passed as an argument to another function. This technique allows a function to call another function. 
+A callback function can run after another function has finished
+<br>
+AIRTABLE API uses callback 
 References for callback:
-W3 schools
+* https://www.w3schools.com/js/js_callback.asp
 
+<br>
 Note: in the project code, we have used callback basically nested callback (callback hell)
 

@@ -19,7 +19,6 @@ A callback function can run after another function has finished
 
 References for callback:
 * https://www.w3schools.com/js/js_callback.asp
-
 <br>
 Note: 
 * AIRTABLE API uses callback 

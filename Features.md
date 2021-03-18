@@ -15,7 +15,7 @@ if the card is tapped again one minute after the SAC clocks in,  it will trigger
  
 Error Catching: if the card is tapped again within a minute after the user clocks out, it will trigger the function statusFailAlreadyOut() and an error message will appear
 
-##Mailing
+## Mailing
 After the user clocks out, an email will be sent to the user(school email) with the following information:
 <br>
 subject: "MakerSpaceNYP - Your shift receipt"

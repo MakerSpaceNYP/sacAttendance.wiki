@@ -14,9 +14,9 @@ database:
 ## Clocking Out
 If the card is tapped again when the SAC shift ends, the clock out timing will be recorded in AIRTABLE, the total time clocked will be automatically calculated in (hh:mm) format and the status will be 'shift ends'
  
-Error Catching: 
+## Error Catching: 
 1. if the card is tapped again within a minute after the user clocks out, it will trigger the function statusFailAlreadyOut() and an error message will appear
-1. if the card is tapped again one minute after the SAC clocks in,  it will trigger the function statusFailAlreadyIn() and an error message will appear,
+1. if the card is tapped again one minute after the SAC clocks in,  it will trigger the function statusFailAlreadyIn() and an error message will appear
 
 ## Mailing
 After the user clocks out, an email will be sent to the user(school email) with the following information:

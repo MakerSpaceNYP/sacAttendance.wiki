@@ -1,19 +1,22 @@
 # Project Features
 
-## Logging In
+## Clocking In
 On tapping a card on the card reader, the system will check for the SAC card id in the SAC information AIRTABLE database
-if the card doesn't exist in the database an error message will pop up, if the id exist, the system will check to see if the date the card is tapped equals to the present date and if the 'Check Out Date-Time' is not already recorded in the AIRTABLE  for that user, a successful clocked in message will appear and the check in time and date will then be recorded into AIRTABLE and the status will be on-shift
-the following information will appear in the SAC Time Sheet
-database
+if the card doesn't exist in the database an error message will pop up, if the id exist, the system will check to see if the date the card is tapped equals to the present date and if the 'Check Out Date-Time' is not already recorded in the AIRTABLE for that user, a successful clocked in message will appear. The check in time and date will then be recorded into AIRTABLE and the status will be 'on-shift'.
+<br>
+The following information will appear in the SAC Time Sheet
+database:
 * Card Id
 * SAC name
 * Admin number
 * Check in date and time
-
-## Logging Out
-if the card is tapped again one minute after the SAC clocks in,  it will trigger the function statusFailAlreadyIn() an error message will appear, else if the card is tapped again when the SAC shift ends, the clock out timing will be recorded, the total time clocked will be automatically calculated with in hh:mm format and the status will be shift ends
  
-Error Catching: if the card is tapped again within a minute after the user clocks out, it will trigger the function statusFailAlreadyOut() and an error message will appear
+## Clocking Out
+If the card is tapped again when the SAC shift ends, the clock out timing will be recorded in AIRTABLE, the total time clocked will be automatically calculated in (hh:mm) format and the status will be 'shift ends'
+ 
+Error Catching: 
+1. if the card is tapped again within a minute after the user clocks out, it will trigger the function statusFailAlreadyOut() and an error message will appear
+1. if the card is tapped again one minute after the SAC clocks in,  it will trigger the function statusFailAlreadyIn() and an error message will appear,
 
 ## Mailing
 After the user clocks out, an email will be sent to the user(school email) with the following information:

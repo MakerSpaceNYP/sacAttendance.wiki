@@ -25,10 +25,10 @@ After the user clocks out, an email will be sent to the user(school email) with 
 <br>
 subject: "MakerSpaceNYP - Your shift receipt"
 * SAC name
-* card id
-* admin number
+* Card id
+* Admin number
 * Clock in date and time 
-* clock out date and time
+* Clock out date and time
 
 
 ## Callback

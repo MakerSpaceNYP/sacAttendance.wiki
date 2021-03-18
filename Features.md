@@ -1,5 +1,7 @@
 # Project Features
 Database: AIRTABLE- SAC information and SAC Time Sheet 
+## SAC Information
+to record new SACs Admin Card Id to AIRTABLE, go to the SAC information database, scan their cards onto the card reader and then fill up their names and admin numbers
 ## Clocking In
 On tapping a card on the card reader, the system will check for the SAC card id in the SAC information AIRTABLE database
 if the card doesn't exist in the database an error message will pop up, if the id exist, the system will check to see if the date the card is tapped equals to the present date and if the 'Check Out Date-Time' is not already recorded in the AIRTABLE for that user, a successful clocked in message will appear. The check in time and date will then be recorded into AIRTABLE and the status will be 'on-shift'.

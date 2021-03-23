@@ -1,4 +1,7 @@
 # How to use the SAC Attendance System 
+## AIRTABLE
+to access AIRTABLE databases, approach Ms Winnie or Operation Team for username and password
+
 ## GIT FLOW
 1. After doing a deep pull from GitHub <br>
 2. Create a feature branch from the development branch <br>

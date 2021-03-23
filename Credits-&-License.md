@@ -1,6 +1,7 @@
 # CREDITS & LICENSES
 ## Credits 
-Airtable API Key
+AIRTABLE API Key
+To log in to AIRTABLE to view the databases or edit it, approach Ms Winnie for username and password
 ### Project Contributors:
 * Xinyang
 * Dylan

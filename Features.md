@@ -30,6 +30,10 @@ subject: "MakerSpaceNYP - Your shift receipt"
 * Clock in date and time 
 * Clock out date and time
 
+## Forget To Clock Out
+we have used CronJob to check the AIRTABLE database for SAC who have not clock out aka if the 'Check Out Date-Time' is empty
+the 'job' will run everyday at midnight to check for SACs who have not clocked out and change the status to 'Pending'
+and then send an email using SendGrid to Ms. Winnie and the SAC school account to let them know that the SAC has not clocked out yet
 
 ## Callback
 Brief Definition: A callback is a function passed as an argument to another function. This technique allows a function to call another function.

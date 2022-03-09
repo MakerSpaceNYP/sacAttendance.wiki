@@ -15,7 +15,7 @@ to access AIRTABLE databases, approach Ms Winnie or Operation Team for username 
 ## Version 
 to access the version --> domain name/about <br>
 you can view the details in the package.json file <br>
-the current version is 1.0.0-2021.03.05-0206h <br>
+the current version is 1.1.0-2021.09.21-0335h <br>
 To make changes in version:<br>
 increment the version number in package.json and thus git push
 <br>
